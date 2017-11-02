@@ -1,4 +1,4 @@
-# Installation
+## Installation
 1. Download Theme File (themename.theme.css)
 2. Move the file into %AppData%\BetterDiscord\themes
 3. Restart Discord by pressing Ctrl+R
